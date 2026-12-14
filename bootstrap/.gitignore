@@ -4,7 +4,7 @@ bootstrap.auto.tfvars
 .terraform/
 *.tfstate
 *.tfstate.*
-tfplan
+tfplan*
 backend_override.tf
 # merge gate
 merge-gate/.venv/
